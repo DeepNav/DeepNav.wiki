@@ -74,3 +74,7 @@ void loop() {
   }
 }
 ```
+
+### Waterproof computer case
+
+- Aluminum base: https://www.homedepot.com/p/Everbilt-6-in-x-18-in-22-Gauge-Aluminum-Metal-Sheet-801487/204225785
