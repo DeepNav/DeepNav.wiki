@@ -78,3 +78,10 @@ void loop() {
 ### Waterproof computer case
 
 - Aluminum base: https://www.homedepot.com/p/Everbilt-6-in-x-18-in-22-Gauge-Aluminum-Metal-Sheet-801487/204225785
+
+
+### RP connects to Arduino via i2c
+
+All sensors can be treated as slaves via i2c bus, so does the Arduino
+
+http://radiostud.io/howto-i2c-communication-rpi/
